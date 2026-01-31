@@ -1,0 +1,1321 @@
+{
+  "version": "2026.01.29.1",
+  "schema": [
+    {
+      "key": "symptoms",
+      "title": "Signs and Symptoms",
+      "sort_order": 0
+    },
+    {
+      "key": "vaccination",
+      "title": "Vaccination",
+      "sort_order": 1
+    },
+    {
+      "key": "precautions",
+      "title": "Precautions",
+      "sort_order": 2
+    },
+    {
+      "key": "decontamination",
+      "title": "Decontamination",
+      "sort_order": 3
+    }
+  ],
+  "pathogens": [
+    {
+      "abbrev": "MRSA",
+      "name": "Methicillin-Resistant Staphylococcus Aureus",
+      "symptoms": [
+        "Skin - red, swollen, painful bumps or boils that may contain pus",
+        "Skin - warm to touch, may resemble spider bites",
+        "Respiratory - pneumonia with fever, cough, shortness of breath (if infection spreads to lungs)",
+        "Constitutional - fever, chills, fatigue"
+      ],
+      "precautions": [
+        "Use standard precautions plus contact precautions",
+        "Wear gloves and gown for all patient contact",
+        "Use eye protection if splash risk exists",
+        "Place surgical mask on patient if tolerated"
+      ],
+      "decontamination": [
+        "Remove and bag contaminated PPE immediately after patient contact",
+        "Perform hand hygiene with soap and water or alcohol-based sanitizer",
+        "Clean and disinfect all equipment with EPA-registered hospital disinfectant",
+        "Clean vehicle surfaces with appropriate disinfectant, focusing on high-touch areas",
+        "Launder contaminated clothing separately in hot water"
+      ]
+    },
+    {
+      "abbrev": "TB",
+      "name": "Tuberculosis",
+      "symptoms": [
+        "Respiratory - persistent cough lasting 3+ weeks, sometimes with bloody sputum",
+        "Respiratory - chest pain, difficulty breathing",
+        "Constitutional - fever, night sweats, chills",
+        "Constitutional - unexplained weight loss, loss of appetite",
+        "Constitutional - fatigue and weakness"
+      ],
+      "precautions": [
+        "Use airborne precautions - N95 respirator or higher required",
+        "Ensure proper fit-testing of respirators",
+        "Place surgical mask on patient if tolerated",
+        "Maximize vehicle ventilation - open windows, use exhaust fans",
+        "Limit number of personnel exposed to patient"
+      ],
+      "decontamination": [
+        "Allow adequate air exchanges in vehicle (at least 20 minutes with ventilation)",
+        "Clean and disinfect all surfaces with EPA-registered disinfectant",
+        "Remove and dispose of N95 respirator properly - do not touch front of mask",
+        "Perform thorough hand hygiene",
+        "Equipment should be dedicated to patient or thoroughly disinfected",
+        "Personnel should monitor for symptoms and consider TB testing if exposed"
+      ]
+    },
+    {
+      "abbrev": "Ebola",
+      "name": "Ebola Virus Disease",
+      "symptoms": [
+        "Constitutional - sudden onset high fever (≥101.5°F)",
+        "Constitutional - severe fatigue, muscle pain, weakness",
+        "GI - severe diarrhea, vomiting, abdominal pain",
+        "GI - unexplained bleeding or bruising",
+        "Skin - rash",
+        "Other - headache, sore throat, hiccups"
+      ],
+      "precautions": [
+        "Use maximum barrier precautions - full PPE required",
+        "Wear impermeable gown or coverall, N95 respirator, face shield, double gloves, boot covers",
+        "Avoid any direct contact with bodily fluids",
+        "Trained observer should supervise all PPE donning and doffing",
+        "Limit personnel exposure - only essential personnel",
+        "Notify hospital and public health authorities immediately"
+      ],
+      "decontamination": [
+        "Follow strict protocols for PPE removal with trained observer present",
+        "Use EPA-registered disinfectant effective against Ebola (e.g., bleach solution)",
+        "All equipment must be disinfected or disposed of as regulated medical waste",
+        "Vehicle must be thoroughly decontaminated by trained personnel before return to service",
+        "All exposed personnel must be monitored for 21 days post-exposure",
+        "Hand hygiene between each step of PPE removal",
+        "Consider vehicle out of service until professional decontamination completed"
+      ]
+    },
+    {
+      "abbrev": "C. diff",
+      "name": "Clostridioides difficile Infection",
+      "symptoms": [
+        "GI - watery diarrhea (3+ times per day), often foul-smelling",
+        "GI - abdominal cramping and tenderness",
+        "GI - nausea, loss of appetite",
+        "Constitutional - fever",
+        "Other - dehydration signs (dry mouth, decreased urination, dizziness)",
+        "Other - blood or pus in stool (severe cases)"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Do NOT rely solely on alcohol-based hand sanitizer (ineffective against spores)",
+        "Wash hands with soap and water before and after patient contact",
+        "Use disposable equipment when possible",
+        "Minimize contamination of vehicle surfaces"
+      ],
+      "decontamination": [
+        "Wash hands thoroughly with soap and water (alcohol sanitizers do NOT kill C. diff spores)",
+        "Clean all surfaces with EPA-registered sporicidal disinfectant or bleach solution (1:10 dilution)",
+        "Remove and bag contaminated PPE carefully to avoid spreading spores",
+        "Allow disinfectant proper contact time (typically 5-10 minutes) before wiping",
+        "Pay special attention to high-touch surfaces and any areas with visible contamination",
+        "Launder contaminated linens separately with bleach if possible"
+      ]
+    },
+    {
+      "abbrev": "COVID-19",
+      "name": "Coronavirus Disease 2019 (SARS-CoV-2)",
+      "symptoms": [
+        "Respiratory - cough, shortness of breath or difficulty breathing",
+        "Respiratory - sore throat, congestion or runny nose",
+        "Constitutional - fever or chills",
+        "Constitutional - fatigue, muscle or body aches",
+        "Other - new loss of taste or smell",
+        "Other - headache",
+        "GI - nausea, vomiting, diarrhea (less common)"
+      ],
+      "precautions": [
+        "Use airborne and contact precautions for aerosol-generating procedures",
+        "Wear N95 respirator or equivalent, eye protection, gown, and gloves",
+        "Place surgical mask on patient if tolerated and oxygen requirements allow",
+        "Maximize vehicle ventilation - use exhaust fans, open windows when weather permits",
+        "Consider patient placement to minimize exposure to personnel",
+        "Standard precautions may be sufficient for routine care depending on current guidelines"
+      ],
+      "decontamination": [
+        "Remove PPE carefully, performing hand hygiene between steps",
+        "Clean and disinfect all surfaces with EPA-registered disinfectant effective against SARS-CoV-2",
+        "Allow adequate ventilation time in vehicle (minimum 15-20 minutes with air exchange)",
+        "Focus on high-touch surfaces: stretcher rails, equipment handles, door handles, radio controls",
+        "Dispose of or decontaminate all single-use items",
+        "Perform hand hygiene with soap and water or alcohol-based sanitizer (≥60% alcohol)",
+        "Clean and disinfect reusable medical equipment before next use"
+      ]
+    },
+    {
+      "abbrev": "HBV",
+      "name": "Hepatitis B Virus",
+      "symptoms": [
+        "Constitutional - fever, fatigue, loss of appetite",
+        "GI - nausea, vomiting, abdominal pain",
+        "Other - dark urine, clay-colored stools",
+        "Other - jaundice (yellowing of skin and eyes)",
+        "Other - joint pain",
+        "Note - many cases are asymptomatic"
+      ],
+      "precautions": [
+        "Use standard precautions for all patient contact",
+        "Wear gloves when handling blood or body fluids",
+        "Use eye protection and mask if splash risk exists",
+        "Handle sharps with extreme care - use safety devices",
+        "Ensure vaccination status is current for all personnel"
+      ],
+      "decontamination": [
+        "Clean blood spills immediately with EPA-registered disinfectant or 1:10 bleach solution",
+        "Dispose of sharps in approved puncture-resistant containers immediately",
+        "Remove contaminated PPE and perform hand hygiene",
+        "Clean and disinfect all contaminated surfaces and equipment",
+        "Report any needlestick or exposure incident immediately for post-exposure prophylaxis"
+      ]
+    },
+    {
+      "abbrev": "HCV",
+      "name": "Hepatitis C Virus",
+      "symptoms": [
+        "Constitutional - fatigue, fever",
+        "GI - nausea, poor appetite, abdominal pain",
+        "Other - dark urine",
+        "Other - jaundice (less common than HBV)",
+        "Other - joint pain",
+        "Note - most acute infections are asymptomatic"
+      ],
+      "precautions": [
+        "Use standard precautions for all patient contact",
+        "Wear gloves when handling blood or body fluids",
+        "Use eye protection if splash risk exists",
+        "Handle sharps with extreme care",
+        "No vaccine available - prevention is key"
+      ],
+      "decontamination": [
+        "Clean blood spills with EPA-registered disinfectant or bleach solution",
+        "Dispose of sharps immediately in approved containers",
+        "Perform hand hygiene after removing contaminated PPE",
+        "Disinfect all contaminated equipment and surfaces",
+        "Report exposures immediately - post-exposure testing recommended"
+      ]
+    },
+    {
+      "abbrev": "HIV",
+      "name": "Human Immunodeficiency Virus",
+      "symptoms": [
+        "Acute - flu-like illness 2-4 weeks post-exposure (fever, fatigue, rash, sore throat)",
+        "Acute - swollen lymph nodes, muscle aches",
+        "Chronic - often asymptomatic for years",
+        "Advanced - opportunistic infections, severe weight loss",
+        "Advanced - persistent fever, chronic diarrhea"
+      ],
+      "precautions": [
+        "Use standard precautions for all patient contact",
+        "Wear gloves when handling blood or body fluids",
+        "Use eye protection and mask if splash risk exists",
+        "Handle sharps with extreme care - use safety devices",
+        "Avoid needlestick injuries"
+      ],
+      "decontamination": [
+        "Clean blood spills immediately with EPA-registered disinfectant",
+        "Dispose of sharps in approved puncture-resistant containers",
+        "Remove contaminated PPE and perform hand hygiene",
+        "Disinfect all contaminated surfaces",
+        "Report exposures immediately - post-exposure prophylaxis available and most effective within 2 hours"
+      ]
+    },
+    {
+      "abbrev": "Influenza",
+      "name": "Influenza (Seasonal Flu)",
+      "symptoms": [
+        "Respiratory - cough, sore throat, runny or stuffy nose",
+        "Constitutional - sudden onset fever, chills",
+        "Constitutional - fatigue, muscle or body aches",
+        "Other - headache",
+        "GI - vomiting and diarrhea (more common in children)"
+      ],
+      "precautions": [
+        "Use droplet precautions - surgical mask required",
+        "Place surgical mask on patient if tolerated",
+        "Use eye protection if within 6 feet of patient",
+        "Wear gloves and gown for contact with respiratory secretions",
+        "Encourage annual vaccination for all personnel"
+      ],
+      "decontamination": [
+        "Remove and dispose of PPE properly",
+        "Perform hand hygiene with soap and water or alcohol-based sanitizer",
+        "Clean and disinfect all surfaces with EPA-registered disinfectant",
+        "Focus on high-touch surfaces",
+        "Allow adequate ventilation in vehicle"
+      ]
+    },
+    {
+      "abbrev": "Meningitis",
+      "name": "Bacterial Meningitis",
+      "symptoms": [
+        "Neurological - severe headache, stiff neck",
+        "Neurological - altered mental status, confusion",
+        "Neurological - sensitivity to light (photophobia)",
+        "Constitutional - sudden onset high fever",
+        "Skin - petechial or purpuric rash (meningococcal)",
+        "Other - nausea, vomiting, seizures"
+      ],
+      "precautions": [
+        "Use droplet precautions - surgical mask required until bacterial cause ruled out",
+        "Place surgical mask on patient if tolerated",
+        "Minimize face-to-face contact within 3 feet",
+        "Wear eye protection",
+        "Consider prophylactic antibiotics for close contacts"
+      ],
+      "decontamination": [
+        "Remove PPE and perform hand hygiene",
+        "Clean and disinfect all surfaces and equipment",
+        "Notify receiving facility of suspected meningitis",
+        "Exposed personnel should monitor for symptoms",
+        "Prophylactic antibiotics may be indicated for close unprotected contact"
+      ]
+    },
+    {
+      "abbrev": "Pertussis",
+      "name": "Whooping Cough (Bordetella pertussis)",
+      "symptoms": [
+        "Respiratory - severe coughing fits followed by 'whooping' sound during inhalation",
+        "Respiratory - thick mucus production",
+        "Respiratory - vomiting after coughing fits",
+        "Constitutional - low-grade fever (early stage)",
+        "Other - apnea in infants",
+        "Note - may appear as common cold initially"
+      ],
+      "precautions": [
+        "Use droplet precautions - surgical mask required",
+        "Place surgical mask on patient if tolerated",
+        "Minimize face-to-face contact",
+        "Ensure personnel vaccination status is current (Tdap)",
+        "Consider prophylactic antibiotics for exposed unvaccinated personnel"
+      ],
+      "decontamination": [
+        "Remove PPE and perform hand hygiene",
+        "Clean and disinfect all surfaces with appropriate disinfectant",
+        "Ensure adequate ventilation in vehicle",
+        "Exposed personnel should monitor for symptoms for 21 days",
+        "Post-exposure prophylaxis may be recommended"
+      ]
+    },
+    {
+      "abbrev": "Scabies",
+      "name": "Scabies Infestation",
+      "symptoms": [
+        "Skin - intense itching, especially at night",
+        "Skin - pimple-like rash, small blisters or scales",
+        "Skin - burrow tracks (thin, irregular lines)",
+        "Common sites - between fingers, wrists, elbows, waistline, genitals",
+        "Other - sores from scratching, secondary bacterial infection"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Avoid direct skin-to-skin contact",
+        "Minimize contact with patient clothing and bedding",
+        "Use disposable equipment when possible"
+      ],
+      "decontamination": [
+        "Remove and bag contaminated PPE immediately",
+        "Perform hand hygiene thoroughly",
+        "Bag contaminated linens and seal - launder in hot water and dry on high heat",
+        "Clean and disinfect all surfaces and equipment",
+        "Items that cannot be washed should be sealed in plastic bag for 72 hours",
+        "Monitor personnel for symptoms for several weeks"
+      ]
+    },
+    {
+      "abbrev": "Measles",
+      "name": "Measles (Rubeola)",
+      "symptoms": [
+        "Constitutional - high fever (may spike to 104-105°F)",
+        "Respiratory - cough, runny nose, sore throat",
+        "Other - red, watery eyes (conjunctivitis)",
+        "Skin - red, blotchy rash starting on face and spreading to body (appears 3-5 days after symptoms)",
+        "Other - Koplik spots (tiny white spots inside mouth)",
+        "Constitutional - fatigue, body aches"
+      ],
+      "precautions": [
+        "Use airborne precautions - N95 respirator required",
+        "Place surgical mask on patient if tolerated",
+        "Ensure personnel immunity status - vaccination or prior infection",
+        "Non-immune personnel should not provide care if possible",
+        "Virus remains airborne for up to 2 hours after patient leaves area"
+      ],
+      "decontamination": [
+        "Allow adequate air exchanges (minimum 2 hours with proper ventilation)",
+        "Remove and dispose of N95 respirator properly",
+        "Clean and disinfect all surfaces",
+        "Perform hand hygiene",
+        "Non-immune exposed personnel require post-exposure prophylaxis within 72 hours",
+        "Monitor for symptoms for 21 days post-exposure"
+      ]
+    },
+    {
+      "abbrev": "Chickenpox",
+      "name": "Varicella (Chickenpox)",
+      "symptoms": [
+        "Skin - itchy rash with fluid-filled blisters, starting on face/trunk then spreading",
+        "Skin - lesions in various stages (macules, vesicles, crusts) simultaneously",
+        "Constitutional - fever, fatigue, loss of appetite",
+        "Other - headache",
+        "Note - contagious 1-2 days before rash appears"
+      ],
+      "precautions": [
+        "Use airborne and contact precautions - N95 respirator, gown, and gloves required",
+        "Ensure personnel immunity status - vaccination or prior infection",
+        "Non-immune personnel should not provide care",
+        "Cover all lesions if possible",
+        "Patient is contagious until all lesions are crusted over"
+      ],
+      "decontamination": [
+        "Allow adequate air exchanges in vehicle",
+        "Remove PPE carefully and perform hand hygiene",
+        "Clean and disinfect all surfaces and equipment",
+        "Dispose of contaminated materials properly",
+        "Non-immune exposed personnel should receive post-exposure vaccination within 3-5 days",
+        "Monitor for symptoms for 21 days"
+      ]
+    },
+    {
+      "abbrev": "Shingles",
+      "name": "Herpes Zoster (Shingles)",
+      "symptoms": [
+        "Skin - painful rash with fluid-filled blisters in dermatomal distribution (usually one-sided)",
+        "Neurological - burning, tingling, or shooting pain before rash appears",
+        "Other - fever, headache, fatigue",
+        "Other - sensitivity to touch in affected area",
+        "Note - not contagious via respiratory route but can transmit varicella through direct contact"
+      ],
+      "precautions": [
+        "Use contact precautions if lesions are covered - gloves and gown",
+        "Use airborne and contact precautions if disseminated or immunocompromised patient",
+        "Avoid direct contact with lesions",
+        "Ensure personnel varicella immunity status",
+        "Cover all lesions during transport"
+      ],
+      "decontamination": [
+        "Remove contaminated PPE and perform hand hygiene",
+        "Clean and disinfect all surfaces that contacted patient or lesions",
+        "Bag contaminated linens separately",
+        "Standard disinfection adequate for surfaces",
+        "Non-immune personnel exposed to open lesions may require post-exposure prophylaxis"
+      ]
+    },
+    {
+      "abbrev": "Norovirus",
+      "name": "Norovirus Gastroenteritis",
+      "symptoms": [
+        "GI - sudden onset nausea, vomiting (often forceful/projectile)",
+        "GI - watery diarrhea, abdominal cramping",
+        "Constitutional - low-grade fever, body aches",
+        "Other - dehydration (dry mouth, decreased urination, dizziness)",
+        "Note - symptoms typically last 1-3 days, highly contagious"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Use mask and eye protection during episodes of vomiting",
+        "Minimize contamination from vomit and stool",
+        "Use disposable equipment when possible",
+        "Avoid touching face during patient contact"
+      ],
+      "decontamination": [
+        "Clean contaminated areas immediately with EPA-registered norovirus disinfectant or bleach solution (1:10 dilution)",
+        "Wash hands with soap and water - alcohol sanitizers are less effective",
+        "Remove and bag contaminated PPE carefully",
+        "Allow proper contact time for disinfectants (5-10 minutes)",
+        "Clean all high-touch surfaces thoroughly",
+        "Bag contaminated linens separately and launder with bleach",
+        "Personnel should monitor for symptoms for 48 hours"
+      ]
+    },
+    {
+      "abbrev": "RSV",
+      "name": "Respiratory Syncytial Virus",
+      "symptoms": [
+        "Respiratory - runny nose, cough, sneezing",
+        "Respiratory - wheezing, difficulty breathing (especially in infants)",
+        "Respiratory - rapid breathing, nasal flaring in severe cases",
+        "Constitutional - fever, decreased appetite",
+        "Other - irritability in infants",
+        "Note - can be severe in infants, elderly, and immunocompromised"
+      ],
+      "precautions": [
+        "Use contact and droplet precautions - gloves, gown, and surgical mask",
+        "Use eye protection within 6 feet of patient",
+        "Place surgical mask on patient if age-appropriate and tolerated",
+        "Minimize face-to-face contact",
+        "Wash hands thoroughly - virus survives on surfaces"
+      ],
+      "decontamination": [
+        "Remove PPE and perform hand hygiene with soap and water",
+        "Clean and disinfect all surfaces - RSV can survive for hours on surfaces",
+        "Focus on high-touch areas and any surfaces contacted by respiratory secretions",
+        "Disinfect all equipment",
+        "Avoid touching face after patient contact until decontamination complete"
+      ]
+    },
+    {
+      "abbrev": "SARS",
+      "name": "Severe Acute Respiratory Syndrome",
+      "symptoms": [
+        "Constitutional - high fever (>100.4°F), chills",
+        "Respiratory - cough, shortness of breath, difficulty breathing",
+        "Constitutional - headache, muscle aches, malaise",
+        "GI - diarrhea (in some cases)",
+        "Respiratory - pneumonia on chest X-ray",
+        "Note - progression to respiratory failure in severe cases"
+      ],
+      "precautions": [
+        "Use airborne, droplet, and contact precautions - full PPE required",
+        "Wear N95 respirator or PAPR, eye protection, gown, and gloves",
+        "Place surgical mask on patient if tolerated",
+        "Maximize vehicle ventilation",
+        "Limit personnel exposure",
+        "Notify hospital and public health authorities immediately"
+      ],
+      "decontamination": [
+        "Remove PPE following strict protocol with hand hygiene between steps",
+        "Allow adequate air exchanges in vehicle (minimum 30 minutes)",
+        "Clean and disinfect all surfaces with EPA-registered disinfectant",
+        "Dispose of all contaminated materials as infectious waste",
+        "Exposed personnel should self-monitor for symptoms for 10 days",
+        "Consider post-exposure quarantine based on current guidelines"
+      ]
+    },
+    {
+      "abbrev": "MERS",
+      "name": "Middle East Respiratory Syndrome",
+      "symptoms": [
+        "Respiratory - fever, cough, shortness of breath",
+        "Respiratory - pneumonia (common), respiratory failure (severe cases)",
+        "GI - diarrhea, nausea, vomiting",
+        "Constitutional - chills, muscle aches",
+        "Note - higher mortality rate in elderly and those with chronic conditions"
+      ],
+      "precautions": [
+        "Use airborne, droplet, and contact precautions - full PPE required",
+        "Wear N95 respirator or higher, eye protection, gown, and gloves",
+        "Place surgical mask on patient if tolerated",
+        "Maximize vehicle ventilation",
+        "Limit personnel exposure",
+        "Notify receiving facility and public health immediately"
+      ],
+      "decontamination": [
+        "Follow strict PPE removal protocol",
+        "Allow adequate vehicle ventilation (minimum 30 minutes)",
+        "Clean and disinfect all surfaces thoroughly",
+        "Dispose of contaminated materials as infectious waste",
+        "Monitor exposed personnel for symptoms for 14 days",
+        "Report exposures to public health authorities"
+      ]
+    },
+    {
+      "abbrev": "Mumps",
+      "name": "Mumps",
+      "symptoms": [
+        "Other - painful, swollen salivary glands (especially parotid glands)",
+        "Constitutional - fever, headache, muscle aches",
+        "Constitutional - fatigue, loss of appetite",
+        "Other - difficulty chewing or swallowing",
+        "Complications - orchitis (testicular inflammation), meningitis, hearing loss (rare)"
+      ],
+      "precautions": [
+        "Use droplet precautions - surgical mask required",
+        "Place surgical mask on patient if tolerated",
+        "Ensure personnel vaccination status (MMR vaccine)",
+        "Minimize face-to-face contact within 6 feet",
+        "Non-immune personnel should avoid patient contact if possible"
+      ],
+      "decontamination": [
+        "Remove PPE and perform hand hygiene",
+        "Clean and disinfect all surfaces and equipment",
+        "Ensure adequate ventilation",
+        "Non-immune exposed personnel should receive MMR vaccine within 72 hours",
+        "Monitor for symptoms for 25 days post-exposure"
+      ]
+    },
+    {
+      "abbrev": "Rubella",
+      "name": "Rubella (German Measles)",
+      "symptoms": [
+        "Skin - pink or red rash starting on face and spreading downward",
+        "Other - swollen lymph nodes (especially behind ears and back of neck)",
+        "Constitutional - low-grade fever",
+        "Other - headache, mild conjunctivitis",
+        "Other - joint pain (more common in adults)",
+        "Note - often mild; dangerous to developing fetuses"
+      ],
+      "precautions": [
+        "Use droplet precautions - surgical mask required",
+        "Place surgical mask on patient if tolerated",
+        "Ensure personnel vaccination status (MMR vaccine)",
+        "Pregnant personnel should not provide care",
+        "Non-immune personnel should avoid patient contact"
+      ],
+      "decontamination": [
+        "Remove PPE and perform hand hygiene",
+        "Clean and disinfect all surfaces",
+        "Non-immune exposed personnel, especially pregnant, require immediate evaluation",
+        "Post-exposure vaccination recommended for non-immune contacts",
+        "Monitor for symptoms for 21 days"
+      ]
+    },
+    {
+      "abbrev": "VRE",
+      "name": "Vancomycin-Resistant Enterococcus",
+      "symptoms": [
+        "Other - often colonization without symptoms",
+        "GI - diarrhea (if causing C. diff-like infection)",
+        "Other - urinary tract infection symptoms (dysuria, frequency, urgency)",
+        "Other - wound infection (redness, drainage, pain)",
+        "Systemic - bloodstream infection (fever, chills, hypotension)"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Avoid contamination of vehicle surfaces",
+        "Use dedicated or disposable equipment when possible",
+        "Remove PPE before leaving patient area"
+      ],
+      "decontamination": [
+        "Perform hand hygiene with soap and water or alcohol-based sanitizer",
+        "Clean and disinfect all surfaces with EPA-registered hospital disinfectant",
+        "Remove and bag contaminated PPE carefully",
+        "Focus on high-touch surfaces",
+        "Ensure equipment is thoroughly cleaned before reuse"
+      ]
+    },
+    {
+      "abbrev": "CRE",
+      "name": "Carbapenem-Resistant Enterobacteriaceae",
+      "symptoms": [
+        "Other - often colonization without symptoms",
+        "Respiratory - pneumonia (fever, cough, difficulty breathing)",
+        "GI - intra-abdominal infection (pain, fever)",
+        "Other - urinary tract infection",
+        "Systemic - bloodstream infection (sepsis, fever, chills, confusion)",
+        "Note - high mortality rate when invasive infection occurs"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Use eye protection if splash risk exists",
+        "Avoid contamination of environment",
+        "Use dedicated equipment when possible",
+        "Notify receiving facility of CRE status"
+      ],
+      "decontamination": [
+        "Perform thorough hand hygiene",
+        "Clean and disinfect all surfaces with appropriate disinfectant",
+        "Remove and bag contaminated PPE carefully",
+        "Use sporicidal disinfectant or bleach solution if available",
+        "Ensure complete decontamination before next patient use"
+      ]
+    },
+    {
+      "abbrev": "Lice",
+      "name": "Pediculosis (Head, Body, or Pubic Lice)",
+      "symptoms": [
+        "Skin - intense itching in affected area",
+        "Skin - tickling feeling of movement in hair",
+        "Skin - sores from scratching, may become infected",
+        "Other - visible lice or nits (eggs) in hair or on clothing seams",
+        "Other - irritability, difficulty sleeping"
+      ],
+      "precautions": [
+        "Use contact precautions for body lice - gloves and gown",
+        "Standard precautions sufficient for head lice",
+        "Avoid head-to-head or direct contact",
+        "Do not share personal items or equipment",
+        "Bag patient belongings separately"
+      ],
+      "decontamination": [
+        "Remove and bag contaminated PPE",
+        "Perform hand hygiene",
+        "Bag contaminated linens separately - launder in hot water and dry on high heat",
+        "Clean and vacuum vehicle thoroughly",
+        "Items that cannot be washed should be sealed in plastic bag for 2 weeks or dry cleaned",
+        "Lice cannot survive more than 1-2 days away from human host"
+      ]
+    },
+    {
+      "abbrev": "Bedbugs",
+      "name": "Bed Bug Infestation",
+      "symptoms": [
+        "Skin - red, itchy bites often in lines or clusters",
+        "Skin - bite marks typically on exposed areas (face, neck, arms, hands)",
+        "Other - allergic reactions (rare but can be severe)",
+        "Other - secondary infections from scratching",
+        "Note - bites often appear within hours to days after being bitten"
+      ],
+      "precautions": [
+        "Use standard precautions - bed bugs do not transmit disease",
+        "Avoid sitting on patient's furniture or bedding",
+        "Keep equipment and bags off floor and bed",
+        "Inspect clothing and equipment after call",
+        "Bag patient belongings separately if infestation evident"
+      ],
+      "decontamination": [
+        "Inspect vehicle, equipment, and uniforms carefully after transport",
+        "Vacuum vehicle thoroughly, especially seams and crevices",
+        "Wash uniforms in hot water and dry on high heat immediately",
+        "Heat treatment (above 120°F) kills all life stages of bed bugs",
+        "If infestation suspected in vehicle, report immediately for professional treatment",
+        "Bed bugs can survive for months without feeding"
+      ]
+    },
+    {
+      "abbrev": "Mpox",
+      "name": "Monkeypox (Mpox)",
+      "symptoms": [
+        "Constitutional - fever, headache, muscle aches, backache",
+        "Other - swollen lymph nodes (distinguishes from smallpox)",
+        "Skin - rash that progresses from macules to papules to vesicles to pustules, then crusts",
+        "Skin - rash often starts on face then spreads, can be on palms and soles",
+        "Constitutional - chills, exhaustion",
+        "Note - incubation period 7-14 days, lesions can be painful"
+      ],
+      "precautions": [
+        "Use contact and droplet precautions - gloves, gown, and surgical mask",
+        "Use airborne precautions (N95) if respiratory symptoms present",
+        "Cover all lesions if possible",
+        "Avoid direct contact with rash or body fluids",
+        "Use eye protection",
+        "Notify receiving facility and public health authorities"
+      ],
+      "decontamination": [
+        "Remove PPE carefully and perform hand hygiene between steps",
+        "Clean and disinfect all surfaces with EPA-registered disinfectant",
+        "Bag contaminated linens separately",
+        "Use disinfectants effective against enveloped viruses",
+        "Monitor exposed personnel for symptoms for 21 days",
+        "Vaccination may be available for high-risk exposures"
+      ]
+    },
+    {
+      "abbrev": "Legionella",
+      "name": "Legionnaires' Disease (Legionella pneumophila)",
+      "symptoms": [
+        "Respiratory - cough, shortness of breath",
+        "Respiratory - pneumonia with consolidation on chest X-ray",
+        "Constitutional - high fever, chills",
+        "GI - nausea, vomiting, diarrhea",
+        "Neurological - headache, confusion, altered mental status",
+        "Constitutional - muscle aches, fatigue"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission",
+        "Wear gloves if contact with respiratory secretions likely",
+        "Use mask and eye protection if splash risk exists",
+        "Focus on source identification (water systems)"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard hospital disinfectant",
+        "No special decontamination required - disease spread via aerosolized water, not person-to-person",
+        "Investigate potential environmental sources if outbreak suspected"
+      ]
+    },
+    {
+      "abbrev": "Strep A",
+      "name": "Group A Streptococcus (Strep Throat/Scarlet Fever)",
+      "symptoms": [
+        "Respiratory - sore throat, painful swallowing",
+        "Other - red, swollen tonsils, sometimes with white patches or pus",
+        "Other - swollen lymph nodes in neck",
+        "Constitutional - fever, headache",
+        "Skin - fine, sandpaper-like rash (scarlet fever)",
+        "Other - nausea, vomiting, abdominal pain (especially children)"
+      ],
+      "precautions": [
+        "Use droplet precautions - surgical mask required",
+        "Place surgical mask on patient if tolerated",
+        "Minimize face-to-face contact within 3 feet",
+        "Use standard precautions after 24 hours of antibiotic treatment"
+      ],
+      "decontamination": [
+        "Remove PPE and perform hand hygiene",
+        "Clean and disinfect all surfaces and equipment",
+        "Ensure adequate ventilation",
+        "Monitor for symptoms if unprotected exposure occurred",
+        "Seek evaluation if sore throat or fever develops"
+      ]
+    },
+    {
+      "abbrev": "E. coli O157",
+      "name": "Escherichia coli O157:H7",
+      "symptoms": [
+        "GI - severe abdominal cramps",
+        "GI - watery diarrhea that becomes bloody",
+        "GI - nausea, vomiting",
+        "Constitutional - low-grade fever or no fever",
+        "Complications - hemolytic uremic syndrome (HUS) with kidney failure, especially in children",
+        "Other - dehydration"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Avoid contamination with fecal material",
+        "Use disposable equipment when possible",
+        "Perform hand hygiene with soap and water - alcohol sanitizers less effective"
+      ],
+      "decontamination": [
+        "Wash hands thoroughly with soap and water",
+        "Clean contaminated surfaces with EPA-registered disinfectant or bleach solution",
+        "Remove and bag contaminated PPE carefully",
+        "Bag contaminated linens separately",
+        "Ensure complete hand hygiene - E. coli can survive on hands",
+        "Report suspected cases to public health (often reportable)"
+      ]
+    },
+    {
+      "abbrev": "Salmonella",
+      "name": "Salmonellosis",
+      "symptoms": [
+        "GI - diarrhea (may be bloody), abdominal cramps",
+        "GI - nausea, vomiting",
+        "Constitutional - fever, chills",
+        "Other - headache, muscle aches",
+        "Other - dehydration",
+        "Note - symptoms typically appear 6-72 hours after exposure"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Minimize contamination with fecal material",
+        "Perform hand hygiene with soap and water",
+        "Use disposable equipment when possible"
+      ],
+      "decontamination": [
+        "Wash hands thoroughly with soap and water",
+        "Clean and disinfect all surfaces with appropriate disinfectant",
+        "Remove and bag contaminated PPE",
+        "Bag contaminated linens separately and launder with hot water",
+        "Focus on preventing fecal-oral transmission"
+      ]
+    },
+    {
+      "abbrev": "Shigella",
+      "name": "Shigellosis",
+      "symptoms": [
+        "GI - diarrhea (often bloody), abdominal cramping",
+        "GI - tenesmus (painful straining during bowel movements)",
+        "Constitutional - fever",
+        "Other - nausea, vomiting (less common)",
+        "Other - dehydration, especially in young children",
+        "Note - very contagious, small infectious dose"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Highly contagious - strict hand hygiene essential",
+        "Avoid any contamination with fecal material",
+        "Use soap and water - alcohol sanitizers less effective"
+      ],
+      "decontamination": [
+        "Wash hands thoroughly with soap and water - critical to prevent transmission",
+        "Clean all surfaces with EPA-registered disinfectant or bleach solution",
+        "Remove and bag contaminated PPE carefully",
+        "Bag contaminated linens separately",
+        "Very small dose can cause infection - meticulous hand hygiene required",
+        "Personnel should not prepare food for others if exposed until cleared"
+      ]
+    },
+    {
+      "abbrev": "Giardia",
+      "name": "Giardiasis",
+      "symptoms": [
+        "GI - watery, foul-smelling diarrhea",
+        "GI - greasy stools that float",
+        "GI - abdominal cramps, bloating, gas",
+        "GI - nausea",
+        "Constitutional - weight loss, dehydration",
+        "Note - symptoms may last several weeks"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown",
+        "Minimize contamination with fecal material",
+        "Perform hand hygiene with soap and water",
+        "Cysts can survive in environment for months"
+      ],
+      "decontamination": [
+        "Wash hands thoroughly with soap and water - alcohol sanitizers ineffective against cysts",
+        "Clean surfaces with EPA-registered disinfectant or bleach solution",
+        "Remove and bag contaminated PPE",
+        "Bag contaminated linens separately",
+        "Giardia cysts are resistant to chlorine - proper cleaning essential"
+      ]
+    },
+    {
+      "abbrev": "Cryptosporidium",
+      "name": "Cryptosporidiosis",
+      "symptoms": [
+        "GI - watery diarrhea (can be profuse)",
+        "GI - abdominal cramping, nausea",
+        "Constitutional - low-grade fever, dehydration",
+        "Other - weight loss",
+        "Note - can be severe and prolonged in immunocompromised patients",
+        "Note - resistant to chlorine disinfection"
+      ],
+      "precautions": [
+        "Use contact precautions - gloves and gown required",
+        "Avoid contamination with fecal material",
+        "Perform hand hygiene with soap and water",
+        "Immunocompromised patients at high risk for severe disease"
+      ],
+      "decontamination": [
+        "Wash hands thoroughly with soap and water - alcohol sanitizers ineffective",
+        "Clean surfaces with EPA-registered disinfectant effective against Cryptosporidium",
+        "Hydrogen peroxide or bleach solutions recommended",
+        "Remove and bag contaminated PPE",
+        "Oocysts very resistant to disinfectants - mechanical cleaning important"
+      ]
+    },
+    {
+      "abbrev": "Rabies",
+      "name": "Rabies Virus",
+      "symptoms": [
+        "Neurological - anxiety, confusion, agitation, hallucinations",
+        "Neurological - hydrophobia (fear of water), difficulty swallowing",
+        "Neurological - hypersalivation, facial muscle spasms",
+        "Constitutional - fever, headache, weakness",
+        "Other - insomnia, partial paralysis",
+        "Note - symptoms appear after long incubation (weeks to months); nearly 100% fatal once symptoms appear"
+      ],
+      "precautions": [
+        "Use standard precautions with additional PPE",
+        "Avoid contact with saliva and other body fluids",
+        "Wear gloves, gown, mask, and eye protection",
+        "Document any animal bite or exposure history",
+        "No person-to-person transmission except via transplantation"
+      ],
+      "decontamination": [
+        "Clean any exposure to saliva immediately with soap and water for 15 minutes",
+        "Remove contaminated PPE and perform hand hygiene",
+        "Disinfect surfaces with standard hospital disinfectant (virus is fragile)",
+        "Report any saliva exposure for post-exposure prophylaxis evaluation",
+        "PEP is nearly 100% effective if given before symptom onset"
+      ]
+    },
+    {
+      "abbrev": "Tetanus",
+      "name": "Tetanus (Lockjaw)",
+      "symptoms": [
+        "Neurological - jaw cramping (lockjaw), muscle stiffness in neck",
+        "Neurological - difficulty swallowing, muscle spasms",
+        "Neurological - painful body spasms lasting several minutes (often triggered by minor stimuli)",
+        "Constitutional - fever, sweating",
+        "Other - elevated blood pressure, rapid heart rate",
+        "Note - no person-to-person transmission; from wound contamination"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission",
+        "Ensure personnel vaccination status is current (Td/Tdap)",
+        "Focus on wound assessment and history",
+        "Minimize stimuli that can trigger muscle spasms during transport"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "No special decontamination required",
+        "Ensure own tetanus vaccination status is current",
+        "Booster recommended every 10 years or after high-risk wounds if >5 years since last dose"
+      ]
+    },
+    {
+      "abbrev": "Anthrax",
+      "name": "Bacillus anthracis (Anthrax)",
+      "symptoms": [
+        "Cutaneous - painless skin sore with black center that appears after small bump or blister",
+        "Respiratory - flu-like symptoms initially, then severe breathing problems, shock (inhalation anthrax)",
+        "GI - fever, nausea, vomiting, bloody diarrhea, abdominal pain (gastrointestinal anthrax)",
+        "Constitutional - fever, chills, fatigue",
+        "Note - bioterrorism agent; report suspected cases immediately"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission",
+        "Wear gloves, gown, and mask when handling contaminated materials",
+        "Use N95 if powder or aerosol suspected",
+        "Avoid dispersing any powder or contaminated material",
+        "Notify hospital, public health, and law enforcement immediately if suspected bioterrorism"
+      ],
+      "decontamination": [
+        "Remove contaminated clothing and place in sealed bags",
+        "Shower with soap and water if contamination suspected",
+        "Do not vacuum - can aerosolize spores",
+        "Clean surfaces with EPA-registered sporicidal disinfectant or bleach solution",
+        "Leave decontamination to trained hazmat/public health personnel if bioterrorism suspected",
+        "Post-exposure prophylaxis available - seek immediate evaluation if exposed"
+      ]
+    },
+    {
+      "abbrev": "Plague",
+      "name": "Yersinia pestis (Plague)",
+      "symptoms": [
+        "Bubonic - sudden onset fever, chills, painful swollen lymph nodes (buboes)",
+        "Pneumonic - fever, cough, chest pain, bloody or watery mucus (highly contagious)",
+        "Septicemic - fever, chills, weakness, abdominal pain, bleeding, shock, blackened skin",
+        "Constitutional - headache, muscle aches, extreme weakness",
+        "Note - bioterrorism agent; pneumonic plague is highly contagious"
+      ],
+      "precautions": [
+        "Use droplet precautions for pneumonic plague - surgical mask required",
+        "Use standard precautions for bubonic or septicemic plague",
+        "Place surgical mask on patient if pneumonic plague suspected",
+        "Avoid direct contact with buboes or body fluids",
+        "Notify hospital and public health immediately",
+        "Post-exposure prophylaxis available for contacts"
+      ],
+      "decontamination": [
+        "Remove PPE and perform thorough hand hygiene",
+        "Clean and disinfect all surfaces with EPA-registered disinfectant",
+        "Bag contaminated materials separately",
+        "Exposed personnel should receive prophylactic antibiotics",
+        "Monitor for symptoms for 7 days post-exposure",
+        "Notify public health and infectious disease specialists"
+      ]
+    },
+    {
+      "abbrev": "Tularemia",
+      "name": "Francisella tularensis (Tularemia)",
+      "symptoms": [
+        "Constitutional - sudden fever, chills, headache, muscle aches",
+        "Skin - ulcer at site of infection with swollen lymph nodes (ulceroglandular)",
+        "Respiratory - cough, chest pain, difficulty breathing (pneumonic)",
+        "Other - sore throat, mouth ulcers (oropharyngeal)",
+        "Other - eye pain, redness, discharge (oculoglandular)",
+        "Note - bioterrorism agent; various forms based on exposure route"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission",
+        "Wear gloves when handling infected tissues or lymph node drainage",
+        "Use mask and eye protection if aerosol exposure suspected",
+        "Avoid direct contact with ulcers or drainage",
+        "Notify public health if suspected - rare disease, potential bioterrorism agent"
+      ],
+      "decontamination": [
+        "Perform hand hygiene after removing PPE",
+        "Clean and disinfect surfaces with standard hospital disinfectant",
+        "Handle contaminated materials carefully - organism is highly infectious",
+        "No special decontamination required for person-to-person contact",
+        "Seek evaluation if unprotected exposure to respiratory secretions or lesions occurred"
+      ]
+    },
+    {
+      "abbrev": "Botulism",
+      "name": "Clostridium botulinum (Botulism)",
+      "symptoms": [
+        "Neurological - blurred or double vision, drooping eyelids",
+        "Neurological - difficulty speaking, slurred speech",
+        "Neurological - difficulty swallowing, dry mouth",
+        "Neurological - descending muscle weakness and paralysis",
+        "Respiratory - difficulty breathing, respiratory failure",
+        "Note - no fever; no person-to-person transmission; potential bioterrorism agent"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission",
+        "Be prepared for rapid respiratory compromise",
+        "Have airway equipment readily available",
+        "Gloves recommended when handling potentially contaminated materials",
+        "Notify hospital and public health - antitoxin may be needed urgently"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "Toxin is destroyed by heat (boiling for 10 minutes)",
+        "No special decontamination required - toxin not absorbed through intact skin",
+        "If foodborne outbreak suspected, coordinate with public health for source identification"
+      ]
+    },
+    {
+      "abbrev": "Smallpox",
+      "name": "Variola Virus (Smallpox)",
+      "symptoms": [
+        "Constitutional - sudden high fever, severe headache, backache",
+        "Constitutional - severe fatigue, vomiting",
+        "Skin - rash starting as small red spots on tongue and mouth, then spreading to face and body",
+        "Skin - rash progresses to raised bumps, then fluid-filled pustules, then scabs (all lesions in same stage)",
+        "Note - eradicated in 1980; any case would be bioterrorism; extremely contagious"
+      ],
+      "precautions": [
+        "Use airborne and contact precautions - full PPE required (N95, gown, gloves, eye protection)",
+        "Isolate patient immediately",
+        "Notify hospital, public health, CDC, and law enforcement immediately",
+        "Only vaccinated personnel should provide care if possible",
+        "Minimize all contact - highly contagious",
+        "Expect immediate public health and emergency management response"
+      ],
+      "decontamination": [
+        "Follow strict PPE removal protocol",
+        "Decontaminate all surfaces with EPA-registered disinfectant or bleach solution",
+        "Bag all contaminated materials as highly infectious waste",
+        "All contacts require vaccination (effective if given within 3-4 days of exposure)",
+        "Exposed personnel may require quarantine",
+        "Vehicle likely out of service pending extensive decontamination by specialized teams"
+      ]
+    },
+    {
+      "abbrev": "VHF",
+      "name": "Viral Hemorrhagic Fevers (Marburg, Lassa, etc.)",
+      "symptoms": [
+        "Constitutional - sudden high fever, severe fatigue, muscle aches",
+        "GI - nausea, vomiting, diarrhea, abdominal pain",
+        "Hemorrhagic - bleeding under skin, from gums, in internal organs",
+        "Neurological - confusion, seizures, coma (severe cases)",
+        "Other - red eyes, rash, shock, multi-organ failure",
+        "Note - high mortality rates; similar presentation to Ebola"
+      ],
+      "precautions": [
+        "Use maximum barrier precautions - full PPE required",
+        "Wear impermeable gown, N95 or PAPR, face shield, double gloves, boot covers",
+        "Avoid any contact with blood or body fluids",
+        "Trained observer for PPE donning and doffing",
+        "Limit personnel to essential only",
+        "Notify hospital and public health immediately - may require special isolation facility"
+      ],
+      "decontamination": [
+        "Follow strict PPE removal protocol with trained observer",
+        "Use EPA-registered disinfectant effective against VHF or bleach solution",
+        "Dispose of all contaminated materials as high-level infectious waste",
+        "Vehicle requires professional decontamination before return to service",
+        "All exposed personnel monitored for 21 days",
+        "Post-exposure protocols vary by specific virus - coordinate with public health"
+      ]
+    },
+    {
+      "abbrev": "Dengue",
+      "name": "Dengue Fever",
+      "symptoms": [
+        "Constitutional - high fever (up to 106°F), severe headache",
+        "Other - severe eye pain (behind eyes), joint and muscle pain",
+        "Skin - rash (appears 2-5 days after fever onset)",
+        "GI - nausea, vomiting",
+        "Other - mild bleeding (nose bleeds, gum bleeding)",
+        "Severe - hemorrhage, plasma leakage, organ impairment (dengue hemorrhagic fever)",
+        "Note - transmitted by mosquitoes, not person-to-person"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission",
+        "Prevent mosquito bites on patient to avoid transmission to others",
+        "Standard PPE (gloves) when handling blood or body fluids",
+        "No special respiratory or contact precautions needed"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard hospital disinfectant",
+        "Handle blood with standard precautions",
+        "No special decontamination required",
+        "Focus on mosquito bite prevention in endemic areas"
+      ]
+    },
+    {
+      "abbrev": "Zika",
+      "name": "Zika Virus",
+      "symptoms": [
+        "Constitutional - fever, headache, muscle and joint pain",
+        "Skin - rash, itching",
+        "Other - red eyes (conjunctivitis)",
+        "Note - often mild or asymptomatic",
+        "Note - dangerous to developing fetuses (microcephaly, brain defects)",
+        "Complications - Guillain-Barré syndrome (rare)",
+        "Note - transmitted by mosquitoes and sexual contact"
+      ],
+      "precautions": [
+        "Use standard precautions - limited person-to-person transmission",
+        "Avoid blood and body fluid contact",
+        "Prevent mosquito bites on patient",
+        "Pregnant personnel should avoid patient contact if possible (theoretical transmission risk)",
+        "Standard PPE sufficient"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "Handle blood and body fluids with standard precautions",
+        "Advise exposed personnel about sexual transmission risk",
+        "No special decontamination required"
+      ]
+    },
+    {
+      "abbrev": "West Nile",
+      "name": "West Nile Virus",
+      "symptoms": [
+        "Mild - fever, headache, body aches, joint pain",
+        "Mild - vomiting, diarrhea, rash",
+        "Severe - high fever, neck stiffness, stupor, disorientation",
+        "Severe - coma, tremors, seizures, muscle weakness, paralysis",
+        "Note - most infections asymptomatic; <1% develop severe neurological disease",
+        "Note - transmitted by mosquitoes, not person-to-person"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission",
+        "Prevent mosquito bites on patient",
+        "Standard PPE when contact with body fluids likely",
+        "No respiratory or contact precautions needed"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "No special decontamination required",
+        "Report cases to public health (often reportable)",
+        "Focus on mosquito bite prevention in endemic areas"
+      ]
+    },
+    {
+      "abbrev": "Hantavirus",
+      "name": "Hantavirus Pulmonary Syndrome",
+      "symptoms": [
+        "Early - fever, muscle aches (especially thighs, hips, back), fatigue",
+        "Early - headache, dizziness, chills, abdominal problems",
+        "Late (4-10 days) - cough, shortness of breath, rapid progression to respiratory failure",
+        "Late - fluid accumulation in lungs, severe hypoxia",
+        "Note - transmitted via rodent droppings/urine, not person-to-person; high mortality rate"
+      ],
+      "precautions": [
+        "Use standard precautions - no documented person-to-person transmission in US",
+        "Standard PPE sufficient (gloves, mask if splash risk)",
+        "Avoid disturbing rodent droppings or nesting materials",
+        "No special respiratory precautions needed for patient care"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "If exposure to rodent-infested areas, wet down materials before cleaning to avoid aerosolization",
+        "No special decontamination for patient contact",
+        "Report cases to public health - rare disease"
+      ]
+    },
+    {
+      "abbrev": "Lyme",
+      "name": "Lyme Disease (Borrelia burgdorferi)",
+      "symptoms": [
+        "Early - expanding red rash (erythema migrans), often bulls-eye pattern at tick bite site",
+        "Early - fever, chills, headache, fatigue, muscle and joint aches",
+        "Later - severe headaches, neck stiffness, facial palsy (Bell's palsy)",
+        "Later - arthritis with severe joint pain and swelling (especially knees)",
+        "Later - heart palpitations, dizziness, nerve pain",
+        "Note - transmitted by ticks, not person-to-person"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission",
+        "Remove attached tick if still present (use fine-tipped tweezers, pull straight up)",
+        "Standard PPE not required for patient contact",
+        "Educate on tick bite prevention"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "Dispose of removed tick properly",
+        "No special decontamination required",
+        "Personnel should check themselves for ticks after outdoor calls in endemic areas"
+      ]
+    },
+    {
+      "abbrev": "Malaria",
+      "name": "Malaria (Plasmodium species)",
+      "symptoms": [
+        "Constitutional - fever (often cyclical), chills, rigors, sweats",
+        "Constitutional - headache, muscle aches, fatigue",
+        "GI - nausea, vomiting, diarrhea",
+        "Other - anemia, jaundice",
+        "Severe - confusion, seizures, coma, respiratory distress, organ failure",
+        "Note - transmitted by mosquitoes, not person-to-person; consider in travelers from endemic areas"
+      ],
+      "precautions": [
+        "Use standard precautions - no person-to-person transmission (except rare blood-borne)",
+        "Wear gloves when handling blood",
+        "Prevent mosquito bites on patient to avoid transmission",
+        "Standard PPE sufficient"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "Handle blood with standard precautions",
+        "No special decontamination required",
+        "Consider diagnosis in febrile patients with travel history to endemic areas"
+      ]
+    },
+    {
+      "abbrev": "Syphilis",
+      "name": "Syphilis (Treponema pallidum)",
+      "symptoms": [
+        "Primary - painless sore (chancre) at infection site",
+        "Secondary - skin rash (often on palms and soles), mucous membrane lesions, fever, swollen lymph nodes",
+        "Latent - no symptoms but infection persists",
+        "Tertiary - damage to brain, nerves, eyes, heart, blood vessels, bones",
+        "Congenital - transmitted from mother to fetus, can cause severe complications",
+        "Note - sexually transmitted; not casually contagious"
+      ],
+      "precautions": [
+        "Use standard precautions",
+        "Wear gloves if contact with lesions or body fluids likely",
+        "Avoid direct contact with primary or secondary lesions",
+        "No respiratory precautions needed",
+        "Standard PPE sufficient"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "No special decontamination required",
+        "Organism does not survive well outside human host",
+        "Report cases to public health (reportable disease)"
+      ]
+    },
+    {
+      "abbrev": "Gonorrhea",
+      "name": "Neisseria gonorrhoeae (Gonorrhea)",
+      "symptoms": [
+        "Men - burning during urination, white/yellow/green discharge from penis",
+        "Women - often asymptomatic, painful urination, vaginal discharge, bleeding between periods",
+        "Other sites - rectal infection (discharge, itching, pain), throat infection (sore throat)",
+        "Complications - pelvic inflammatory disease, epididymitis, disseminated infection",
+        "Note - sexually transmitted; not casually contagious"
+      ],
+      "precautions": [
+        "Use standard precautions",
+        "Wear gloves if contact with genital secretions likely",
+        "No respiratory or contact precautions beyond standard",
+        "Standard PPE sufficient"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "No special decontamination required",
+        "Organism does not survive well outside human host",
+        "Report cases to public health (reportable disease)"
+      ]
+    },
+    {
+      "abbrev": "Chlamydia",
+      "name": "Chlamydia trachomatis",
+      "symptoms": [
+        "Often asymptomatic in both men and women",
+        "Women - abnormal vaginal discharge, burning during urination, pelvic pain",
+        "Men - discharge from penis, burning during urination, testicular pain",
+        "Complications - pelvic inflammatory disease, infertility, ectopic pregnancy",
+        "Other - rectal infection (pain, discharge), eye infection (conjunctivitis)",
+        "Note - sexually transmitted; most common reportable STI"
+      ],
+      "precautions": [
+        "Use standard precautions",
+        "Wear gloves if contact with genital secretions likely",
+        "No special respiratory or contact precautions",
+        "Standard PPE sufficient"
+      ],
+      "decontamination": [
+        "Perform standard hand hygiene",
+        "Clean and disinfect equipment with standard disinfectant",
+        "No special decontamination required",
+        "Report cases to public health (reportable disease)"
+      ]
+    }
+  ]
+}
