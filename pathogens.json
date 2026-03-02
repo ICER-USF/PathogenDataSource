@@ -1,5 +1,5 @@
 {
-  "version": "2026.01.29.1",
+  "version": "2026.03.02.1",
   "schema": [
     {
       "key": "symptoms",
@@ -20,6 +20,11 @@
       "key": "decontamination",
       "title": "Decontamination",
       "sort_order": 3
+    },
+    {
+      "key": "outbreaks",
+      "title": "Notable Outbreaks",
+      "sort_order": 4
     }
   ],
   "pathogens": [
@@ -99,6 +104,9 @@
         "All exposed personnel must be monitored for 21 days post-exposure",
         "Hand hygiene between each step of PPE removal",
         "Consider vehicle out of service until professional decontamination completed"
+      ],
+      "outbreaks": [
+        "Reston, Virginia - 2008"
       ]
     },
     {
